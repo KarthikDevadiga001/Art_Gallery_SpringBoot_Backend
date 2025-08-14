@@ -33,4 +33,5 @@ build/
 .vscode/
 
 ## test files ##
-com/reactventures/artgallery/Controller/HelloController.java
+src/main/java/com/reactventures/artgallery/Controller/HelloController.java
+src/main/resources/application.properties
